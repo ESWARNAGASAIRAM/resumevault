@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Resumes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+<h2>📄 Resume Vault</h2>
+
+<a href="dashboard.html">Dashboard</a>
+<a href="resumes.html">My Resumes</a>
+<a href="profile.html">Profile</a>
+<a href="index.html">Logout</a>
+
+</div>
+
+<div class="main">
+
+<h1>My Resumes</h1>
+
+<table>
+
+<tr>
+<th>Resume</th>
+<th>Action</th>
+</tr>
+
+<tr>
+<td>Resume.pdf</td>
+<td>View</td>
+</tr>
+
+<tr>
+<td>AWS_Resume.pdf</td>
+<td>View</td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>
